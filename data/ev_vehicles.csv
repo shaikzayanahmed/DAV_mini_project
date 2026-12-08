@@ -1,0 +1,121 @@
+Vehicle_ID,Model,Battery_Chemistry,Nominal_Capacity_kWh,Rated_Range_km,Climate_Zone,Primary_Charger,Replacement_Cost_USD
+EV_001,Tata Tiago EV,LFP,24.0,315,Temperate,DC_Fast,4200
+EV_002,Hyundai Kona EV,NMC,64.0,484,Hot,Home_AC,10200
+EV_003,BYD Atto 3,LFP,60.5,521,Hot,DC_Fast,9500
+EV_004,Tesla Model 3 LR,NCA,75.0,560,Temperate,Mixed,12500
+EV_005,BYD Atto 3,LFP,60.5,521,Cold,Mixed,9500
+EV_006,MG ZS EV,NMC,50.3,461,Cold,Mixed,8200
+EV_007,MG ZS EV,NMC,50.3,461,Hot,Home_AC,8200
+EV_008,Tata Nexon EV Max,LFP,40.5,437,Cold,Mixed,6500
+EV_009,Tata Tiago EV,LFP,24.0,315,Temperate,DC_Fast,4200
+EV_010,Hyundai Kona EV,NMC,64.0,484,Cold,DC_Fast,10200
+EV_011,Hyundai Kona EV,NMC,64.0,484,Hot,Home_AC,10200
+EV_012,Tata Nexon EV Max,LFP,40.5,437,Temperate,Mixed,6500
+EV_013,Tesla Model 3 LR,NCA,75.0,560,Cold,Home_AC,12500
+EV_014,Hyundai Kona EV,NMC,64.0,484,Temperate,Mixed,10200
+EV_015,Hyundai Kona EV,NMC,64.0,484,Temperate,Mixed,10200
+EV_016,Tata Nexon EV Max,LFP,40.5,437,Temperate,Mixed,6500
+EV_017,Tesla Model 3 LR,NCA,75.0,560,Cold,Mixed,12500
+EV_018,MG ZS EV,NMC,50.3,461,Temperate,DC_Fast,8200
+EV_019,MG ZS EV,NMC,50.3,461,Temperate,Home_AC,8200
+EV_020,Hyundai Kona EV,NMC,64.0,484,Hot,Home_AC,10200
+EV_021,Hyundai Kona EV,NMC,64.0,484,Temperate,DC_Fast,10200
+EV_022,Tata Nexon EV Max,LFP,40.5,437,Hot,Mixed,6500
+EV_023,Tata Nexon EV Max,LFP,40.5,437,Hot,Mixed,6500
+EV_024,Hyundai Kona EV,NMC,64.0,484,Temperate,Home_AC,10200
+EV_025,MG ZS EV,NMC,50.3,461,Hot,Mixed,8200
+EV_026,Hyundai Kona EV,NMC,64.0,484,Hot,Mixed,10200
+EV_027,BYD Atto 3,LFP,60.5,521,Hot,Home_AC,9500
+EV_028,BYD Atto 3,LFP,60.5,521,Temperate,Mixed,9500
+EV_029,Tesla Model 3 LR,NCA,75.0,560,Temperate,DC_Fast,12500
+EV_030,Tata Nexon EV Max,LFP,40.5,437,Temperate,Home_AC,6500
+EV_031,Tesla Model 3 LR,NCA,75.0,560,Temperate,Mixed,12500
+EV_032,Tata Nexon EV Max,LFP,40.5,437,Hot,DC_Fast,6500
+EV_033,Tesla Model 3 LR,NCA,75.0,560,Temperate,DC_Fast,12500
+EV_034,BYD Atto 3,LFP,60.5,521,Temperate,Home_AC,9500
+EV_035,Tata Tiago EV,LFP,24.0,315,Hot,Mixed,4200
+EV_036,Tata Tiago EV,LFP,24.0,315,Temperate,Mixed,4200
+EV_037,Tesla Model 3 LR,NCA,75.0,560,Hot,Mixed,12500
+EV_038,Tata Tiago EV,LFP,24.0,315,Temperate,Home_AC,4200
+EV_039,Hyundai Kona EV,NMC,64.0,484,Temperate,Home_AC,10200
+EV_040,BYD Atto 3,LFP,60.5,521,Temperate,DC_Fast,9500
+EV_041,MG ZS EV,NMC,50.3,461,Hot,Home_AC,8200
+EV_042,Tesla Model 3 LR,NCA,75.0,560,Cold,DC_Fast,12500
+EV_043,Tata Nexon EV Max,LFP,40.5,437,Temperate,Home_AC,6500
+EV_044,Hyundai Kona EV,NMC,64.0,484,Temperate,DC_Fast,10200
+EV_045,Tata Tiago EV,LFP,24.0,315,Temperate,Home_AC,4200
+EV_046,MG ZS EV,NMC,50.3,461,Hot,Home_AC,8200
+EV_047,MG ZS EV,NMC,50.3,461,Hot,Mixed,8200
+EV_048,Tesla Model 3 LR,NCA,75.0,560,Temperate,Mixed,12500
+EV_049,Tata Tiago EV,LFP,24.0,315,Hot,Home_AC,4200
+EV_050,BYD Atto 3,LFP,60.5,521,Temperate,Home_AC,9500
+EV_051,Tata Nexon EV Max,LFP,40.5,437,Temperate,Home_AC,6500
+EV_052,MG ZS EV,NMC,50.3,461,Temperate,Mixed,8200
+EV_053,Hyundai Kona EV,NMC,64.0,484,Cold,Mixed,10200
+EV_054,Tata Nexon EV Max,LFP,40.5,437,Temperate,Mixed,6500
+EV_055,Tata Nexon EV Max,LFP,40.5,437,Cold,Mixed,6500
+EV_056,Tata Tiago EV,LFP,24.0,315,Hot,Home_AC,4200
+EV_057,Tata Nexon EV Max,LFP,40.5,437,Hot,DC_Fast,6500
+EV_058,MG ZS EV,NMC,50.3,461,Hot,Mixed,8200
+EV_059,Hyundai Kona EV,NMC,64.0,484,Temperate,Mixed,10200
+EV_060,Tata Nexon EV Max,LFP,40.5,437,Temperate,Home_AC,6500
+EV_061,MG ZS EV,NMC,50.3,461,Cold,Home_AC,8200
+EV_062,Hyundai Kona EV,NMC,64.0,484,Hot,Home_AC,10200
+EV_063,BYD Atto 3,LFP,60.5,521,Temperate,Mixed,9500
+EV_064,Hyundai Kona EV,NMC,64.0,484,Hot,DC_Fast,10200
+EV_065,Tata Nexon EV Max,LFP,40.5,437,Cold,Home_AC,6500
+EV_066,Tata Tiago EV,LFP,24.0,315,Temperate,Mixed,4200
+EV_067,BYD Atto 3,LFP,60.5,521,Cold,DC_Fast,9500
+EV_068,MG ZS EV,NMC,50.3,461,Temperate,DC_Fast,8200
+EV_069,BYD Atto 3,LFP,60.5,521,Hot,Home_AC,9500
+EV_070,Tata Nexon EV Max,LFP,40.5,437,Cold,Home_AC,6500
+EV_071,BYD Atto 3,LFP,60.5,521,Temperate,DC_Fast,9500
+EV_072,Tata Tiago EV,LFP,24.0,315,Cold,Mixed,4200
+EV_073,Tesla Model 3 LR,NCA,75.0,560,Cold,Mixed,12500
+EV_074,Tesla Model 3 LR,NCA,75.0,560,Temperate,DC_Fast,12500
+EV_075,MG ZS EV,NMC,50.3,461,Temperate,Home_AC,8200
+EV_076,BYD Atto 3,LFP,60.5,521,Hot,Home_AC,9500
+EV_077,Tata Tiago EV,LFP,24.0,315,Temperate,Home_AC,4200
+EV_078,Tesla Model 3 LR,NCA,75.0,560,Cold,Home_AC,12500
+EV_079,Hyundai Kona EV,NMC,64.0,484,Hot,DC_Fast,10200
+EV_080,Tata Nexon EV Max,LFP,40.5,437,Temperate,Home_AC,6500
+EV_081,Tesla Model 3 LR,NCA,75.0,560,Cold,Mixed,12500
+EV_082,Hyundai Kona EV,NMC,64.0,484,Temperate,Home_AC,10200
+EV_083,Tata Nexon EV Max,LFP,40.5,437,Temperate,Mixed,6500
+EV_084,Tata Nexon EV Max,LFP,40.5,437,Temperate,Mixed,6500
+EV_085,Tesla Model 3 LR,NCA,75.0,560,Hot,Home_AC,12500
+EV_086,Hyundai Kona EV,NMC,64.0,484,Cold,Mixed,10200
+EV_087,Tata Tiago EV,LFP,24.0,315,Temperate,Home_AC,4200
+EV_088,Hyundai Kona EV,NMC,64.0,484,Cold,Home_AC,10200
+EV_089,Tesla Model 3 LR,NCA,75.0,560,Hot,Mixed,12500
+EV_090,Tata Nexon EV Max,LFP,40.5,437,Cold,Home_AC,6500
+EV_091,Tesla Model 3 LR,NCA,75.0,560,Temperate,Mixed,12500
+EV_092,Tesla Model 3 LR,NCA,75.0,560,Hot,Home_AC,12500
+EV_093,Hyundai Kona EV,NMC,64.0,484,Temperate,DC_Fast,10200
+EV_094,Tata Tiago EV,LFP,24.0,315,Hot,DC_Fast,4200
+EV_095,Hyundai Kona EV,NMC,64.0,484,Hot,DC_Fast,10200
+EV_096,Hyundai Kona EV,NMC,64.0,484,Temperate,Home_AC,10200
+EV_097,Tata Nexon EV Max,LFP,40.5,437,Hot,Home_AC,6500
+EV_098,Hyundai Kona EV,NMC,64.0,484,Hot,Mixed,10200
+EV_099,Tesla Model 3 LR,NCA,75.0,560,Hot,Mixed,12500
+EV_100,Tesla Model 3 LR,NCA,75.0,560,Temperate,Mixed,12500
+EV_101,Tata Tiago EV,LFP,24.0,315,Cold,Mixed,4200
+EV_102,BYD Atto 3,LFP,60.5,521,Temperate,Home_AC,9500
+EV_103,Tesla Model 3 LR,NCA,75.0,560,Cold,Home_AC,12500
+EV_104,Hyundai Kona EV,NMC,64.0,484,Temperate,Mixed,10200
+EV_105,MG ZS EV,NMC,50.3,461,Cold,Home_AC,8200
+EV_106,Tata Tiago EV,LFP,24.0,315,Temperate,DC_Fast,4200
+EV_107,BYD Atto 3,LFP,60.5,521,Temperate,Home_AC,9500
+EV_108,Tata Tiago EV,LFP,24.0,315,Temperate,Home_AC,4200
+EV_109,Hyundai Kona EV,NMC,64.0,484,Temperate,Home_AC,10200
+EV_110,Tata Tiago EV,LFP,24.0,315,Hot,Mixed,4200
+EV_111,Hyundai Kona EV,NMC,64.0,484,Temperate,Mixed,10200
+EV_112,MG ZS EV,NMC,50.3,461,Cold,DC_Fast,8200
+EV_113,BYD Atto 3,LFP,60.5,521,Temperate,Home_AC,9500
+EV_114,Tata Tiago EV,LFP,24.0,315,Temperate,Mixed,4200
+EV_115,Tesla Model 3 LR,NCA,75.0,560,Temperate,Home_AC,12500
+EV_116,MG ZS EV,NMC,50.3,461,Hot,Home_AC,8200
+EV_117,Tata Tiago EV,LFP,24.0,315,Temperate,DC_Fast,4200
+EV_118,Tesla Model 3 LR,NCA,75.0,560,Temperate,DC_Fast,12500
+EV_119,Hyundai Kona EV,NMC,64.0,484,Cold,DC_Fast,10200
+EV_120,Tesla Model 3 LR,NCA,75.0,560,Hot,Mixed,12500
